@@ -1,0 +1,21 @@
+SOP ID: SOP003
+Title: Outlook Troubleshooting
+
+Procedure:
+
+1. Verify internet connection.
+2. Restart Outlook.
+3. Clear Outlook cache.
+4. Run Outlook in safe mode.
+5. Disable conflicting add-ins.
+6. Repair Outlook profile.
+7. Reconfigure mailbox.
+8. Verify Exchange connectivity.
+9. Test email send and receive.
+10. Escalate if unresolved.
+
+Category:
+Email
+
+Priority:
+Medium

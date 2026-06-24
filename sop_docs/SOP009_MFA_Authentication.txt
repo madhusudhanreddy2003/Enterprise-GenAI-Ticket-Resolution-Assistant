@@ -1,0 +1,21 @@
+SOP ID: SOP009
+Title: MFA Troubleshooting
+
+Procedure:
+
+1. Verify registered device.
+2. Check mobile network.
+3. Verify authenticator app.
+4. Re-register device.
+5. Regenerate QR code.
+6. Sync device time.
+7. Test MFA challenge.
+8. Verify successful authentication.
+9. Document resolution.
+10. Escalate if unresolved.
+
+Category:
+Security
+
+Priority:
+High

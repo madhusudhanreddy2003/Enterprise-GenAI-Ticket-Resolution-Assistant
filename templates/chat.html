@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Enterprise AI Ticket Assistant</title>
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/chat.css') }}">
+
+
+</head>
+
+<body>
+    <div class="action-buttons">
+        <a href="/admin/login">
+            <button>Admin Login</button>
+        </a>
+    </div>
+
+    
+
+<div class="container">
+
+    <h1>Enterprise AI Ticket Assistant</h1>
+
+<form method="POST">
+
+    <textarea
+        name="query"
+        placeholder="Describe your issue..."
+        required></textarea>
+
+    <br>
+
+    <button type="submit">
+        Submit Ticket
+    </button>
+
+</form>
+
+{% if ticket_no %}
+
+<div class="ticket-card">
+
+    <h2>
+        Ticket Created: #{{ ticket_no }}
+    </h2>
+
+</div>
+
+{% endif %}
+
+{% if response %}
+
+<div class="response">
+
+    <pre>{{ response }}</pre>
+
+</div>
+
+{% endif %}
+
+{% if ticket_no %}
+
+<div class="feedback-card">
+
+    <h3>Was your issue resolved?</h3>
+
+    <a href="/resolve/{{ ticket_no }}">
+        <button type="button" class="yes-btn">
+            Yes
+        </button>
+    </a>
+
+    <a href="/pending/{{ ticket_no }}">
+        <button type="button" class="no-btn">
+            No
+        </button>
+    </a>
+
+    <a href="/escalate/{{ ticket_no }}">
+        <button type="button" class="escalate-btn">
+            Escalate Ticket
+        </button>
+    </a>
+
+</div>
+
+{% endif %}
+
+
+</div>
+
+</body>
+
+</html>

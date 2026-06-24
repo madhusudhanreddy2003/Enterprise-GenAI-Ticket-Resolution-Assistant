@@ -1,0 +1,21 @@
+SOP ID: SOP006
+Title: Printer Troubleshooting
+
+Procedure:
+
+1. Verify printer power.
+2. Check network connectivity.
+3. Verify printer status.
+4. Clear print queue.
+5. Restart print spooler service.
+6. Reinstall printer driver.
+7. Print test page.
+8. Verify successful printing.
+9. Check toner status.
+10. Escalate hardware issues.
+
+Category:
+Printer
+
+Priority:
+Low

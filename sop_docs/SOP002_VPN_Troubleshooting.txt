@@ -1,0 +1,27 @@
+SOP ID: SOP002
+Title: VPN Troubleshooting
+
+Purpose:
+Resolve VPN connection issues.
+
+Procedure:
+
+1. Verify internet connectivity.
+2. Restart VPN client.
+3. Check VPN credentials.
+4. Clear saved credentials.
+5. Restart VPN service.
+6. Verify VPN gateway availability.
+7. Reauthenticate user.
+8. Retry VPN connection.
+9. Review VPN logs.
+10. Escalate if issue persists.
+
+Escalation:
+Network Team
+
+Priority:
+Medium
+
+Category:
+Network

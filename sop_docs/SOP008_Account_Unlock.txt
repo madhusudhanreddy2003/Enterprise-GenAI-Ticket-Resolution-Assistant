@@ -1,0 +1,21 @@
+SOP ID: SOP008
+Title: Account Unlock Procedure
+
+Procedure:
+
+1. Verify employee identity.
+2. Search Active Directory account.
+3. Check lockout reason.
+4. Unlock account.
+5. Reset password if necessary.
+6. Verify login success.
+7. Document action.
+8. Notify employee.
+9. Monitor for repeated lockouts.
+10. Escalate if recurring.
+
+Category:
+Access
+
+Priority:
+High

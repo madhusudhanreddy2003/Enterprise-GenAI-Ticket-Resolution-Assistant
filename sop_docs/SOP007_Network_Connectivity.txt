@@ -1,0 +1,21 @@
+SOP ID: SOP007
+Title: Network Connectivity Issues
+
+Procedure:
+
+1. Verify cable connection.
+2. Check WiFi signal strength.
+3. Restart network adapter.
+4. Renew IP address.
+5. Flush DNS cache.
+6. Ping gateway.
+7. Ping external website.
+8. Check firewall rules.
+9. Verify proxy settings.
+10. Escalate if unresolved.
+
+Category:
+Network
+
+Priority:
+High

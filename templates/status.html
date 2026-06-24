@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Ticket Status</title>
+
+    <style>
+
+        body{
+            background:#0f172a;
+            color:white;
+            font-family:Segoe UI;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:40px;
+            border-radius:15px;
+            text-align:center;
+        }
+
+        a{
+            text-decoration:none;
+        }
+
+        button{
+            background:#2563eb;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            border-radius:8px;
+            cursor:pointer;
+            margin-top:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>{{ message }}</h1>
+
+    <a href="/">
+
+        <button>
+            Return to Chat
+        </button>
+
+    </a>
+
+</div>
+
+</body>
+
+</html>

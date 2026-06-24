@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enterprise Dashboard</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <h1>Enterprise AI Ticket Dashboard</h1>
+
+    <div class="cards">
+
+        <div class="card total">
+            <h2>{{ stats.total }}</h2>
+            <p>Total Tickets</p>
+        </div>
+
+        <div class="card resolved">
+            <h2>{{ stats.resolved }}</h2>
+            <p>Resolved</p>
+        </div>
+
+        <div class="card pending">
+            <h2>{{ stats.pending }}</h2>
+            <p>Pending</p>
+        </div>
+
+        <div class="card escalated">
+            <h2>{{ stats.escalated }}</h2>
+            <p>Escalated</p>
+        </div>
+
+    </div>
+
+    <div class="action-buttons">
+
+    <a href="/admin/upload_sop">
+        <button>Upload SOP</button>
+    </a>
+
+    <a href="/admin/upload_csv">
+        <button>Upload CSV</button>
+    </a>
+
+
+    
+
+</div>
+
+    <div class="table-container">
+
+        <h2>Recent Tickets</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Ticket No</th>
+                    <th>Issue</th>
+                    <th>Status</th>
+                    <th>Created At</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            {% for ticket in tickets %}
+
+            <tr>
+
+                <td>#{{ ticket[0] }}</td>
+                <td>{{ ticket[1] }}</td>
+
+                <td>
+
+                    {% if ticket[2] == "Resolved" %}
+                    <span class="badge resolved-badge">Resolved</span>
+
+                    {% elif ticket[2] == "Pending" %}
+                    <span class="badge pending-badge">Pending</span>
+
+                    {% else %}
+                    <span class="badge escalated-badge">Escalated</span>
+                    {% endif %}
+
+                </td>
+
+                <td>{{ ticket[3] }}</td>
+
+                <td>
+                    <a href="/ticket/{{ ticket[0] }}">View</a>
+                    |
+                    <a href="/pdf/{{ ticket[0] }}">PDF</a>
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>

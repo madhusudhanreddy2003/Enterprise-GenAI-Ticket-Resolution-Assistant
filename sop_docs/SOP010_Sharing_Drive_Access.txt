@@ -1,0 +1,21 @@
+SOP ID: SOP010
+Title: Shared Drive Access
+
+Procedure:
+
+1. Verify access request.
+2. Confirm manager approval.
+3. Verify Active Directory group.
+4. Add user to group.
+5. Refresh permissions.
+6. Map network drive.
+7. Test access.
+8. Verify folder visibility.
+9. Document access grant.
+10. Notify user.
+
+Category:
+Storage
+
+Priority:
+Medium

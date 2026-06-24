@@ -1,0 +1,21 @@
+SOP ID: SOP004
+Title: Laptop Performance Issues
+
+Procedure:
+
+1. Check CPU utilization.
+2. Check memory utilization.
+3. Remove temporary files.
+4. Run disk cleanup.
+5. Disable unnecessary startup applications.
+6. Update operating system.
+7. Update drivers.
+8. Run antivirus scan.
+9. Reboot system.
+10. Verify performance improvement.
+
+Category:
+Hardware
+
+Priority:
+Medium

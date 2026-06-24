@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Ticket Details</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/ticket.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Ticket Details</h1>
+
+    <div class="card">
+
+        <p><b>Ticket No:</b> #{{ ticket[0] }}</p>
+
+        <p><b>Issue:</b> {{ ticket[1] }}</p>
+
+        <p><b>Category:</b> {{ ticket[2] }}</p>
+
+        <p><b>Priority:</b> {{ ticket[3] }}</p>
+
+        <p><b>Status:</b> {{ ticket[6] }}</p>
+
+        <p><b>Created:</b> {{ ticket[7] }}</p>
+
+        <p><b>Resolved:</b> {{ ticket[8] }}</p>
+
+        <hr>
+
+        <h3>Resolution</h3>
+
+        <pre>{{ ticket[4] }}</pre>
+
+        <h3>Summary</h3>
+
+        <pre>{{ ticket[5] }}</pre>
+
+    </div>
+
+</div>
+
+</body>
+</html>

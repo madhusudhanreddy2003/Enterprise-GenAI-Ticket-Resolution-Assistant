@@ -1,0 +1,21 @@
+SOP ID: SOP005
+Title: Software Installation
+
+Procedure:
+
+1. Verify software request approval.
+2. Download approved software package.
+3. Verify software version.
+4. Run installer.
+5. Accept company license agreement.
+6. Configure installation path.
+7. Complete installation.
+8. Restart device if required.
+9. Verify application launch.
+10. Document installation completion.
+
+Category:
+Software
+
+Priority:
+Low

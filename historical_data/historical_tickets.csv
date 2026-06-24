@@ -1,0 +1,51 @@
+ticket_id,category,priority,issue,resolution,status
+1001,Network,Medium,VPN not connecting,Restarted VPN service and cleared credentials,Resolved
+1002,Network,High,No internet access,Renewed IP address and restarted adapter,Resolved
+1003,Access,High,Password expired,Password reset completed,Resolved
+1004,Access,High,Account locked,Unlocked Active Directory account,Resolved
+1005,Email,Medium,Outlook not opening,Cleared Outlook cache,Resolved
+1006,Email,Medium,Unable to send emails,Repaired Outlook profile,Resolved
+1007,Hardware,Medium,Laptop running slow,Performed disk cleanup and removed temp files,Resolved
+1008,Hardware,Medium,System freezing,Updated device drivers,Resolved
+1009,Printer,Low,Printer offline,Restarted print spooler service,Resolved
+1010,Printer,Low,Printer not printing,Reinstalled printer driver,Resolved
+1011,Security,High,MFA not working,Re-registered MFA device,Resolved
+1012,Storage,Medium,Shared drive inaccessible,Remapped network drive,Resolved
+1013,Software,Low,Teams crashing,Reinstalled Microsoft Teams,Resolved
+1014,Software,Low,Zoom installation failed,Installed latest Zoom package,Resolved
+1015,Network,Medium,VPN disconnecting frequently,Reset VPN configuration,Resolved
+1016,Access,High,Unable to login,Password reset completed,Resolved
+1017,Storage,Medium,Folder access denied,Updated folder permissions,Resolved
+1018,Email,Medium,Mailbox sync issue,Reconfigured mail profile,Resolved
+1019,Hardware,Medium,Slow boot time,Disabled startup applications,Resolved
+1020,Security,High,Authenticator app failure,Generated new MFA QR code,Resolved
+1021,Network,High,DNS resolution failure,Flushed DNS cache and renewed IP,Resolved
+1022,Network,Medium,WiFi disconnecting frequently,Updated wireless adapter driver,Resolved
+1023,Access,Medium,Temporary password not working,Generated new temporary password,Resolved
+1024,Email,Medium,Emails stuck in outbox,Repaired Outlook data file,Resolved
+1025,Software,Low,Microsoft Teams login issue,Cleared Teams cache,Resolved
+1026,Printer,Low,Printer queue stuck,Cleared print queue,Resolved
+1027,Hardware,Medium,Laptop overheating,Cleaned cooling vents and updated BIOS,Resolved
+1028,Storage,Medium,Network drive missing,Remapped network drive,Resolved
+1029,Security,High,User not receiving MFA code,Updated registered phone number,Resolved
+1030,Software,Medium,Application launch failure,Reinstalled application,Resolved
+1031,Network,High,LAN connection unavailable,Re-enabled network adapter,Resolved
+1032,Access,High,User account disabled,Enabled user account,Resolved
+1033,Email,Medium,Outlook search not working,Rebuilt search index,Resolved
+1034,Hardware,Medium,USB ports not working,Updated chipset drivers,Resolved
+1035,Software,Low,Adobe Reader not opening,Repaired Adobe installation,Resolved
+1036,Storage,Medium,File server access denied,Added user to security group,Resolved
+1037,Printer,Low,Printer printing blank pages,Replaced toner cartridge,Resolved
+1038,Network,Medium,VPN authentication error,Updated VPN credentials,Resolved
+1039,Access,Medium,Unable to change password,Forced password reset,Resolved
+1040,Security,High,Authenticator app out of sync,Synchronized device time,Resolved
+1041,Email,Medium,Shared mailbox unavailable,Granted mailbox permissions,Resolved
+1042,Hardware,Medium,Blue screen error,Updated drivers and patched OS,Resolved
+1043,Software,Medium,Excel crashing on startup,Disabled problematic add-ins,Resolved
+1044,Network,High,Unable to access intranet,Corrected proxy settings,Resolved
+1045,Storage,Medium,Folder not visible,Refreshed permissions and relogged user,Resolved
+1046,Printer,Low,Printer not detected on network,Re-added network printer,Resolved
+1047,Security,High,Multiple failed login attempts,Unlocked account and reset password,Resolved
+1048,Email,Medium,Unable to receive emails,Restarted Exchange connectivity services,Resolved
+1049,Hardware,Medium,Low disk space,Removed unnecessary files and temp data,Resolved
+1050,Software,Low,Software license activation issue,Reactivated license and validated key,Resolved
